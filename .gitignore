@@ -1,0 +1,8 @@
+# Server and client key and informaiton
+server.key
+server.crt
+client.key
+client.crt
+
+# Env files 
+.env
